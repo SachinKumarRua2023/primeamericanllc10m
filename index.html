@@ -1456,6 +1456,80 @@
       }
     }
 
+    /* ===== v2: hero audit card, who-we-help, dashboard, compare, exit offer, mobile bar ===== */
+    .hero-split { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; max-width: 1200px; text-align: left; }
+    .hero-split .lead { margin-left: 0 !important; }
+    .hero-split .hero-ctas, .hero-split .hero-stats { justify-content: flex-start; }
+    .hero-split .hero-stats { gap: 30px; flex-wrap: nowrap; }
+    .audit-card { background: #fff; color: var(--text); border-radius: 24px; padding: 32px; box-shadow: 0 40px 80px -30px rgba(0, 0, 0, .6); position: relative; z-index: 2; }
+    .audit-card h2 { font-size: 24px; line-height: 1.25; margin: 12px 0 8px; }
+    .audit-card > p { font-size: 14.5px; color: #5B6473; line-height: 1.55; margin: 0 0 16px; }
+    .audit-card label { display: block; font-size: 13px; font-weight: 700; color: #334155; margin: 0 0 6px; }
+    .audit-card input, .exit-card input { width: 100%; padding: 13px 14px; border: 1.5px solid #E2E8F0; border-radius: 12px; font: 15px 'Inter', sans-serif; margin-bottom: 14px; }
+    .audit-card input:focus, .exit-card input:focus { outline: none; border-color: var(--primary); }
+    .audit-badge { display: inline-block; font-size: 12px; font-weight: 700; color: #0F766E; background: #CCFBF1; padding: 5px 12px; border-radius: 999px; }
+    .audit-fine { font-size: 12.5px !important; color: #64748B !important; margin: 10px 0 0 !important; text-align: center; }
+    .audit-msg { font-size: 14px; margin: 10px 0 0; text-align: center; font-weight: 600; }
+    .audit-msg.ok { color: #0F766E; } .audit-msg.err { color: #B91C1C; }
+    .hp { position: absolute !important; left: -9999px !important; width: 1px !important; height: 1px !important; opacity: 0; }
+
+    .who-tabs { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-bottom: 24px; }
+    .who-tab { border: 1.5px solid #E2E8F0; background: #fff; padding: 11px 22px; border-radius: 999px; font: 600 15px 'Inter', sans-serif; cursor: pointer; color: #475569; }
+    .who-tab.active { background: var(--secondary); color: #fff; border-color: var(--secondary); }
+    .who-panel:not([hidden]) { display: grid; grid-template-columns: 1.4fr .6fr; gap: 32px; background: #fff; border: 1px solid #EEF1F6; border-radius: 24px; padding: 36px; max-width: 980px; margin: 0 auto; box-shadow: 0 24px 50px -36px rgba(15, 23, 42, .35); }
+    .who-panel h3 { font-size: 24px; margin-bottom: 8px; }
+    .who-panel p { color: #5B6473; margin: 0 0 14px; }
+    .who-panel ul { margin: 0; padding-left: 20px; line-height: 1.85; color: #334155; }
+    .who-side { background: var(--bg); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px; justify-content: center; }
+    .who-side span { font-size: 13px; color: #64748B; font-weight: 600; }
+    .who-side strong { font-size: 20px; }
+
+    .dash-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 56px; align-items: center; }
+    .dash-h { font-size: clamp(28px, 3.4vw, 40px); line-height: 1.15; margin: 10px 0 14px; }
+    .dash-p { color: #5B6473; line-height: 1.7; margin: 0 0 16px; }
+    .dash-list { padding-left: 20px; line-height: 1.9; color: #334155; margin: 0; }
+    .dash-mock { background: var(--secondary); border-radius: 22px; padding: 20px; box-shadow: 0 40px 70px -40px rgba(15, 23, 42, .7); }
+    .dash-top { display: flex; align-items: center; gap: 6px; margin-bottom: 16px; }
+    .dash-top .dot { width: 10px; height: 10px; border-radius: 50%; } .dot.r { background: #F87171; } .dot.y { background: #FBBF24; } .dot.g { background: #34D399; }
+    .dash-top em { margin-left: auto; font-size: 11.5px; color: #94A3B8; font-style: normal; }
+    .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    .kpis div { background: rgba(255, 255, 255, .06); border-radius: 14px; padding: 12px; }
+    .kpis span { display: block; font-size: 11.5px; color: #94A3B8; }
+    .kpis strong { display: block; font-size: 22px; color: #fff; margin: 4px 0 2px; }
+    .kpis b { font-size: 12px; } .kpis b.up { color: #34D399; }
+    .dash-chart { width: 100%; height: 150px; margin-top: 16px; }
+    .dash-legend { display: flex; gap: 18px; font-size: 12px; color: #CBD5E1; margin-top: 8px; }
+    .dash-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: middle; }
+
+    .compare-wrap { max-width: 920px; margin: 0 auto; overflow-x: auto; }
+    table.compare { width: 100%; border-collapse: separate; border-spacing: 0; background: #fff; border-radius: 20px; overflow: hidden; border: 1px solid #EEF1F6; font-size: 15px; }
+    .compare th, .compare td { padding: 16px 20px; text-align: left; border-bottom: 1px solid #EEF1F6; }
+    .compare tbody tr:last-child td { border-bottom: 0; }
+    .compare th { font-size: 14px; color: #64748B; }
+    .compare th.us { color: #fff; background: var(--primary); }
+    .compare td.us { font-weight: 700; color: var(--primary); background: #F5F8FF; }
+    .compare td:first-child { font-weight: 600; color: #334155; }
+
+    .exit-modal:not([hidden]) { position: fixed; inset: 0; z-index: 2000; background: rgba(15, 23, 42, .6); display: grid; place-items: center; padding: 20px; }
+    .exit-card { background: #fff; border-radius: 24px; padding: 34px; max-width: 440px; width: 100%; position: relative; animation: popin .3s ease; }
+    .exit-card h2 { font-size: 26px; margin: 12px 0 8px; }
+    .exit-card p { color: #5B6473; line-height: 1.6; margin: 0 0 18px; }
+    .exit-x { position: absolute; top: 12px; right: 16px; border: 0; background: none; font-size: 28px; cursor: pointer; color: #64748B; }
+    @keyframes popin { from { opacity: 0; transform: translateY(12px) scale(.98); } }
+
+    .mobile-bar { display: none; }
+    @media (max-width: 760px) {
+      .hero-split { grid-template-columns: 1fr; gap: 36px; }
+      .who-panel:not([hidden]), .dash-grid { grid-template-columns: 1fr; }
+      .kpis { grid-template-columns: repeat(2, 1fr); }
+      .mobile-bar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 999; background: #fff; border-top: 1px solid #E2E8F0; padding: 10px 12px; gap: 10px; transform: translateY(110%); transition: transform .3s; }
+      .mobile-bar.show { transform: none; }
+      .mobile-bar a { flex: 1; text-align: center; padding: 13px; border-radius: 12px; font-weight: 700; border: 1.5px solid #CBD5E1; }
+      .mobile-bar a.mb-main { flex: 2; background: var(--primary); color: #fff; border-color: var(--primary); }
+      .assist { bottom: 86px; }
+      body { padding-bottom: 70px; }
+    }
+
     /* ===== Upgrade: trust bar, tools, assistant ===== */
     header:not(.scrolled) .logo, header:not(.scrolled) nav a { color: #fff; }
     header:not(.scrolled) .hamburger span { background: #fff; }
@@ -1598,8 +1672,7 @@
         </ul>
       </nav>
       <div class="header-cta">
-        <a href="https://wa.me/19173387086?text=Hi%20Prime%20American%2C%20I%27d%20like%20to%20book%20a%20consultation."
-          target="_blank" rel="noopener" class="btn btn-primary" data-ripple>Book Consultation</a>
+        <a href="#contact" class="btn btn-primary" data-ripple>Free Proposal</a>
         <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
           <span></span><span></span><span></span>
         </button>
@@ -1628,22 +1701,36 @@
   <!-- Hero -->
   <section class="hero" id="hero">
     <canvas id="hero-canvas"></canvas>
-    <div class="container hero-inner">
-      <div class="eyebrow">✦ Trusted by 12+ growing brands</div>
-      <h1>Growth that ranks on <span class="grad-text">Google — and now AI search</span></h1>
-      <p class="lead">Prime American is a premium performance-marketing partner. We combine SEO, paid media, and
-        AI-search optimization (AEO/GEO) to turn visibility into revenue.</p>
-      <div class="hero-ctas">
-        <a href="https://wa.me/19173387086?text=Hi%20Prime%20American%2C%20I%27d%20like%20to%20book%20a%20consultation."
-          target="_blank" rel="noopener" class="btn btn-primary" data-ripple>Book a Free Consultation</a>
-        <a href="#services" class="btn btn-ghost" data-ripple>Explore Services</a>
+    <div class="container hero-inner hero-split">
+      <div class="hero-copy">
+        <div class="eyebrow">✦ SEO · Paid Media · AI Search (GEO)</div>
+        <h1>Growth that ranks on <span class="grad-text">Google, and now AI search</span></h1>
+        <p class="lead">Prime American is a performance marketing partner for growing US businesses. We combine SEO, Google and Meta Ads,
+          and AI-search optimization, so ChatGPT, Gemini and Perplexity recommend you too.</p>
+        <div class="hero-ctas">
+          <a href="#contact" class="btn btn-primary" data-ripple>Get My Free Proposal</a>
+          <a href="#tools" class="btn btn-ghost" data-ripple>Check My AI Visibility</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4.2×</strong><span>Avg. organic traffic growth</span></div>
+          <div><strong>12+</strong><span>Brands scaled</span></div>
+          <div><strong>30</strong><span>AI-search featured citations</span></div>
+          <div><strong>2.6yrs</strong><span>Avg. client tenure</span></div>
+        </div>
       </div>
-      <div class="hero-stats">
-        <div><strong>4.2×</strong><span>Avg. organic traffic growth</span></div>
-        <div><strong>12+</strong><span>Brands scaled</span></div>
-        <div><strong>30</strong><span>AI-search featured citations</span></div>
-        <div><strong>2.6yrs</strong><span>Avg. client tenure</span></div>
-      </div>
+      <form class="audit-card" id="heroAudit" novalidate>
+        <span class="audit-badge">Free · 24-hour turnaround</span>
+        <h2>Get your free SEO + AI-search audit</h2>
+        <p>We’ll check your Google rankings, Business Profile, site speed and whether AI assistants mention you, then send a prioritized fix list.</p>
+        <label for="ha-site">Your website</label>
+        <input id="ha-site" type="url" placeholder="https://yourbusiness.com" required />
+        <label for="ha-email">Work email</label>
+        <input id="ha-email" type="email" placeholder="you@company.com" required />
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <button class="btn btn-primary" type="submit" style="width:100%">Send My Free Audit</button>
+        <p class="audit-fine">No contracts, no spam. A strategist reviews every audit by hand.</p>
+        <p class="audit-msg" role="status"></p>
+      </form>
     </div>
   </section>
 
@@ -1778,6 +1865,40 @@
     </div>
   </section>
 
+  <!-- Who we help -->
+  <section id="who">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">Who We Help</span>
+        <h2>A plan built for your kind of business</h2>
+        <p>Pick your business type to see what we’d focus on first.</p>
+      </div>
+      <div class="who-tabs reveal" role="tablist">
+        <button class="who-tab active" type="button" data-who="local">Local business</button>
+        <button class="who-tab" type="button" data-who="ecom">Ecommerce</button>
+        <button class="who-tab" type="button" data-who="b2b">SaaS &amp; B2B</button>
+      </div>
+      <div class="who-panel reveal" data-who-panel="local">
+        <div><h3>Win the map pack and every “near me” search</h3>
+          <p>For clinics, law firms, home services, restaurants and multi-location brands.</p>
+          <ul><li>Google Business Profile optimization and weekly posts</li><li>A review engine that asks every happy customer</li><li>A page for each city and service</li><li>Call tracking, so you know which channel rings the phone</li></ul></div>
+        <div class="who-side"><span>Usually starts with</span><strong>Starter · $1,500/mo</strong><a href="#contact" class="btn btn-primary" data-prefill="Local SEO">Get my local plan</a></div>
+      </div>
+      <div class="who-panel" data-who-panel="ecom" hidden>
+        <div><h3>Grow profitable revenue, not just traffic</h3>
+          <p>For Shopify, WooCommerce and DTC brands.</p>
+          <ul><li>Product and category SEO</li><li>Google Shopping and Performance Max</li><li>Meta Ads with weekly creative testing</li><li>AI-search visibility for product questions</li></ul></div>
+        <div class="who-side"><span>Usually starts with</span><strong>Growth · $3,800/mo</strong><a href="#contact" class="btn btn-primary" data-prefill="SEO Services">Get my ecommerce plan</a></div>
+      </div>
+      <div class="who-panel" data-who-panel="b2b" hidden>
+        <div><h3>Turn search into booked demos</h3>
+          <p>For SaaS, professional services and B2B companies.</p>
+          <ul><li>Technical SEO and bottom-of-funnel content</li><li>Comparison and alternatives pages that convert</li><li>Google and LinkedIn Ads aimed at buyers</li><li>GEO, so ChatGPT and Perplexity recommend you</li></ul></div>
+        <div class="who-side"><span>Usually starts with</span><strong>Growth or Enterprise</strong><a href="#contact" class="btn btn-primary" data-prefill="AI SEO / AEO / GEO">Get my B2B plan</a></div>
+      </div>
+    </div>
+  </section>
+
   <!-- Process -->
   <section id="process">
     <div class="container">
@@ -1807,6 +1928,57 @@
           <h4>Report &amp; Scale</h4>
           <p>Monthly strategy calls and transparent dashboards keep growth compounding.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live dashboard -->
+  <section id="dashboard" style="background:#fff;">
+    <div class="container dash-grid">
+      <div class="reveal">
+        <span class="section-eyebrow">Full Transparency</span>
+        <h2 class="dash-h">See every lead and every dollar, live</h2>
+        <p class="dash-p">Every client gets a live dashboard, not a monthly PDF. It puts Google Analytics, Search Console and your Google and Meta Ads in one place, with AI-assistant traffic tracked as its own channel.</p>
+        <ul class="dash-list"><li>Updated automatically every day</li><li>Weekly email summary in plain English</li><li>Leads and cost per lead by channel</li><li>Your accounts, your data. Always.</li></ul>
+      </div>
+      <div class="dash-mock reveal" aria-label="Sample client dashboard with illustrative data">
+        <div class="dash-top"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><em>Sample dashboard · illustrative data</em></div>
+        <div class="kpis">
+          <div><span>Organic sessions</span><strong>12,480</strong><b class="up">▲ 18%</b></div>
+          <div><span>Leads</span><strong>214</strong><b class="up">▲ 26%</b></div>
+          <div><span>Cost per lead</span><strong>$38</strong><b class="up">▼ 12%</b></div>
+          <div><span>AI-search visits</span><strong>1,140</strong><b class="up">▲ 64%</b></div>
+        </div>
+        <svg class="dash-chart" viewBox="0 0 400 140" preserveAspectRatio="none" aria-hidden="true">
+          <defs><linearGradient id="dg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2563EB" stop-opacity=".35"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></linearGradient></defs>
+          <path d="M0 120 L40 112 L80 104 L120 108 L160 90 L200 84 L240 70 L280 62 L320 46 L360 38 L400 22 L400 140 L0 140 Z" fill="url(#dg)"/>
+          <path d="M0 120 L40 112 L80 104 L120 108 L160 90 L200 84 L240 70 L280 62 L320 46 L360 38 L400 22" fill="none" stroke="#2563EB" stroke-width="3"/>
+          <path d="M0 130 L40 128 L80 124 L120 122 L160 116 L200 112 L240 104 L280 100 L320 92 L360 86 L400 78" fill="none" stroke="#14B8A6" stroke-width="3" stroke-dasharray="6 6"/>
+        </svg>
+        <div class="dash-legend"><span><i style="background:#2563EB"></i>Organic sessions</span><span><i style="background:#14B8A6"></i>Leads</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comparison -->
+  <section id="compare">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">Why Prime American</span>
+        <h2>How we compare with many agencies</h2>
+      </div>
+      <div class="compare-wrap reveal">
+        <table class="compare">
+          <thead><tr><th></th><th class="us">Prime American</th><th>Many agencies</th></tr></thead>
+          <tbody>
+            <tr><td>Contract</td><td class="us">Month-to-month</td><td>6–12 month lock-in</td></tr>
+            <tr><td>Who runs your account</td><td class="us">A senior strategist</td><td>A junior account manager</td></tr>
+            <tr><td>AI search (ChatGPT, Gemini, Perplexity)</td><td class="us">Included in Growth</td><td>Rarely offered</td></tr>
+            <tr><td>Reporting</td><td class="us">Live dashboard + weekly summary</td><td>Monthly PDF</td></tr>
+            <tr><td>First response</td><td class="us">Instant assistant; a person within 1 business day</td><td>Days</td></tr>
+            <tr><td>Try before you talk</td><td class="us">Free AI Visibility Score and audit</td><td>Sales call first</td></tr>
+          </tbody>
+        </table>
       </div>
     </div>
   </section>
@@ -2367,7 +2539,7 @@
                 <span class="error-msg">Please enter a valid phone number.</span>
               </div>
               <div class="field" data-field="company">
-                <label for="company">Company</label>
+                <label for="company">Company (optional)</label>
                 <input type="text" id="company" name="company" placeholder="Company name" />
                 <span class="error-msg">Please enter your company.</span>
               </div>
@@ -2401,12 +2573,24 @@
                 <span class="error-msg">Please select a budget.</span>
               </div>
             </div>
-            <div class="field" data-field="website">
-              <label for="website">Website (optional)</label>
-              <input type="url" id="website" name="website" placeholder="https://yourbusiness.com" />
+            <div class="form-row">
+              <div class="field" data-field="website">
+                <label for="website">Website (optional)</label>
+                <input type="url" id="website" name="website" placeholder="https://yourbusiness.com" />
+              </div>
+              <div class="field" data-field="timeline">
+                <label for="timeline">When do you want to start?</label>
+                <select id="timeline" name="timeline">
+                  <option>As soon as possible</option>
+                  <option>Within 30 days</option>
+                  <option>In 1–3 months</option>
+                  <option>Just researching</option>
+                </select>
+              </div>
             </div>
+            <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
             <div class="field" data-field="message">
-              <label for="message">Message</label>
+              <label for="message">Message (optional)</label>
               <textarea id="message" name="message" rows="4" placeholder="Tell us about your goals..."></textarea>
               <span class="error-msg">Please enter a message.</span>
             </div>
@@ -2430,14 +2614,36 @@
           <h3>Get growth insights monthly</h3>
           <p>SEO, AEO/GEO, and paid media tactics — no fluff, straight to your inbox.</p>
         </div>
-        <form class="newsletter-form"
-          onsubmit="event.preventDefault(); this.querySelector('button').textContent='Subscribed ✓';">
+        <form class="newsletter-form" id="newsForm">
           <input type="email" required placeholder="you@company.com" />
           <button type="submit">Subscribe</button>
         </form>
       </div>
     </div>
   </section>
+
+  <!-- Exit-intent free audit offer -->
+  <div class="exit-modal" id="exitModal" hidden>
+    <div class="exit-card" role="dialog" aria-modal="true" aria-labelledby="exitTitle">
+      <button class="exit-x" id="exitClose" type="button" aria-label="Close">&times;</button>
+      <span class="audit-badge">Before you go</span>
+      <h2 id="exitTitle">Get a free audit of your website</h2>
+      <p>See exactly why competitors outrank you on Google and in AI answers. Free, sent within 24 hours.</p>
+      <form id="exitForm" novalidate>
+        <input id="ex-site" type="url" placeholder="https://yourbusiness.com" required />
+        <input id="ex-email" type="email" placeholder="you@company.com" required />
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <button class="btn btn-primary" type="submit" style="width:100%">Send My Free Audit</button>
+        <p class="audit-msg" role="status"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Mobile action bar -->
+  <div class="mobile-bar" id="mobileBar">
+    <a href="tel:+19173387086">📞 Call</a>
+    <a href="#contact" class="mb-main">Get Free Proposal</a>
+  </div>
 
   <!-- Footer -->
   <footer>
@@ -2561,10 +2767,10 @@
         name: values.name.length > 1,
         email: emailRe.test(values.email),
         phone: phoneRe.test(values.phone),
-        company: values.company.length > 1,
+        company: true, // optional
         service: values.service !== '',
         budget: values.budget !== '',
-        message: values.message.length > 4
+        message: true // optional
       };
       Object.keys(checks).forEach(key => {
         const fieldEl = leadForm.querySelector(`[data-field="${key}"]`);
@@ -2578,6 +2784,8 @@
       if (valid) {
         const btn = leadForm.querySelector('button[type=submit]');
         btn.disabled = true; btn.textContent = 'Sending…';
+        values.timeline = (document.getElementById('timeline') || {}).value || '';
+        values.source = 'Contact form';
         submitLead(values).then(() => {
           leadForm.style.display = 'none';
           successBox.classList.add('show');
@@ -2651,11 +2859,17 @@
     })();
 
     /* ===================== Upgrade scripts ===================== */
-    // SITE CONFIG: paste a free Web3Forms access key (web3forms.com) so leads arrive by email
-    // without opening the visitor's mail app. Leave empty to fall back to a pre-filled email.
+    // ===================== LEAD DELIVERY SETTINGS =====================
+    // Every form on this page (contact, hero audit, exit offer, newsletter) sends leads here.
+    // 1) EMAIL: FormSubmit.co emails each lead to `leadEmail`. The very first lead triggers a
+    //    one-time "Activate Form" email to that inbox; click it once and every lead after that arrives.
+    //    After activating, you can paste the random alias FormSubmit gives you in place of the email.
+    // 2) GOOGLE SHEET (optional, your online CSV): paste your Apps Script Web App URL in `sheetUrl`.
+    //    Each submission is appended as a new row; File > Download > CSV any time.
+    // Nothing is ever stored on the visitor's computer.
     const SITE = {
-      web3formsKey: '',
       leadEmail: 'countrycoveinc@gmail.com',
+      sheetUrl: '',
       phone: '19173387086',
       phoneShow: '+1 (917) 338-7086'
     };
@@ -2773,20 +2987,87 @@
     log.addEventListener('click', (e) => { if (e.target.matches('a[href^="#"]')) toggleAssist(false); });
     $('assistForm').onsubmit = (e) => { e.preventDefault(); const v = $('assistText').value.trim(); if (!v) return; say(v, 'me'); $('assistText').value = ''; answer(v); };
 
-    // ---- Lead delivery ----
+    // ---- Lead delivery: email (FormSubmit) + Google Sheet; nothing saved in the visitor's browser ----
     async function submitLead(values) {
-      values.website = (document.getElementById('website') || {}).value || '';
-      if (SITE.web3formsKey) {
-        const r = await fetch('https://api.web3forms.com/submit', {
-          method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify(Object.assign({ access_key: SITE.web3formsKey, subject: 'New website lead: ' + values.name, from_name: 'Prime American website' }, values))
-        });
-        if (!r.ok) throw new Error('send failed');
-        return;
+      const lead = Object.assign({
+        source: 'Website', name: '', email: '', phone: '', company: '', website: '', service: '', budget: '', timeline: '', message: ''
+      }, values);
+      if (!lead.website) lead.website = (document.getElementById('website') || {}).value || '';
+      lead.page = location.href;
+      lead.submitted_at = new Date().toISOString();
+      const jobs = [];
+      if (SITE.leadEmail) {
+        jobs.push(fetch('https://formsubmit.co/ajax/' + SITE.leadEmail, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify(Object.assign({
+            _subject: 'New Prime American lead (' + lead.source + '): ' + (lead.name || lead.email),
+            _template: 'table', _captcha: 'false'
+          }, lead))
+        }).then(r => r.json()).then(d => { if (String(d.success) !== 'true') throw new Error(d.message || 'email failed'); }));
       }
-      const body = Object.entries(values).map(([k, v]) => k[0].toUpperCase() + k.slice(1) + ': ' + v).join('\n');
-      window.location.href = 'mailto:' + SITE.leadEmail + '?subject=' + encodeURIComponent('New website lead: ' + values.name) + '&body=' + encodeURIComponent(body);
+      if (SITE.sheetUrl) {
+        // Apps Script web apps don't send CORS headers, so this is fire-and-forget.
+        jobs.push(fetch(SITE.sheetUrl, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(lead) }));
+      }
+      if (!jobs.length) throw new Error('No lead destination configured');
+      const results = await Promise.allSettled(jobs);
+      if (!results.some(r => r.status === 'fulfilled')) throw new Error('All lead destinations failed');
     }
+    const isBot = (form) => { const h = form.querySelector('.hp'); return h && h.value; };
+
+    // ---- Quick audit forms (hero + exit offer) ----
+    function wireAudit(formId, siteId, emailId, source) {
+      const f = document.getElementById(formId); if (!f) return;
+      f.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const msg = f.querySelector('.audit-msg'), btn = f.querySelector('button[type=submit]');
+        const site = document.getElementById(siteId).value.trim(), email = document.getElementById(emailId).value.trim();
+        if (isBot(f)) return;
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || site.length < 4) { msg.className = 'audit-msg err'; msg.textContent = 'Please enter your website and a valid email.'; return; }
+        btn.disabled = true; btn.textContent = 'Sending…';
+        submitLead({ source, email, website: site, service: 'Free audit', message: 'Free SEO + AI-search audit request' })
+          .then(() => { msg.className = 'audit-msg ok'; msg.textContent = '✓ Got it! Your audit arrives within 24 hours.'; btn.textContent = 'Request sent'; try { sessionStorage.setItem('pa_lead', '1'); } catch (_) {} })
+          .catch(() => { btn.disabled = false; btn.textContent = 'Send My Free Audit'; msg.className = 'audit-msg err'; msg.innerHTML = 'That did not send. Please call <a href="tel:+' + SITE.phone + '">' + SITE.phoneShow + '</a>.'; });
+      });
+    }
+    wireAudit('heroAudit', 'ha-site', 'ha-email', 'Hero audit');
+    wireAudit('exitForm', 'ex-site', 'ex-email', 'Exit offer');
+
+    // ---- Newsletter ----
+    const newsForm = document.getElementById('newsForm');
+    if (newsForm) newsForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const input = newsForm.querySelector('input[type=email]'), btn = newsForm.querySelector('button');
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value.trim())) { input.focus(); return; }
+      btn.disabled = true; btn.textContent = 'Sending…';
+      submitLead({ source: 'Newsletter', email: input.value.trim(), message: 'Newsletter signup' })
+        .then(() => { btn.textContent = 'Subscribed ✓'; input.value = ''; })
+        .catch(() => { btn.disabled = false; btn.textContent = 'Try again'; });
+    });
+
+    // ---- Who we help tabs ----
+    document.querySelectorAll('.who-tab').forEach(t => t.addEventListener('click', () => {
+      document.querySelectorAll('.who-tab').forEach(x => x.classList.toggle('active', x === t));
+      document.querySelectorAll('[data-who-panel]').forEach(p => { p.hidden = p.dataset.whoPanel !== t.dataset.who; if (!p.hidden) p.classList.add('in'); });
+    }));
+
+    // ---- Exit-intent offer (desktop, once per session, never after a lead) ----
+    const exitModal = document.getElementById('exitModal');
+    const seen = () => { try { return sessionStorage.getItem('pa_exit') || sessionStorage.getItem('pa_lead'); } catch (_) { return false; } };
+    const armedAt = Date.now() + 8000;
+    document.addEventListener('mouseout', (e) => {
+      if (e.relatedTarget || e.clientY > 0 || Date.now() < armedAt || seen() || window.innerWidth < 760) return;
+      exitModal.hidden = false; try { sessionStorage.setItem('pa_exit', '1'); } catch (_) {}
+    });
+    const closeExit = () => { exitModal.hidden = true; };
+    document.getElementById('exitClose').addEventListener('click', closeExit);
+    exitModal.addEventListener('click', (e) => { if (e.target === exitModal) closeExit(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeExit(); });
+
+    // ---- Mobile action bar appears after the hero ----
+    const mobileBar = document.getElementById('mobileBar');
+    window.addEventListener('scroll', () => mobileBar.classList.toggle('show', window.scrollY > 600), { passive: true });
   </script>
 </body>
 
