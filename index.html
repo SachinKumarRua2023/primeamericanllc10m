@@ -9,7 +9,7 @@
     content="Prime American is a premium digital marketing agency helping startups, ecommerce brands, and local businesses rank on Google, Google Ads, Meta Ads, and AI search engines like ChatGPT, Gemini, Claude, and Perplexity. Book a free consultation." />
   <meta name="keywords"
     content="digital marketing agency, digital marketing services, SEO agency, SEO services, AI SEO, AEO optimization, GEO optimization, local SEO, Google Ads agency, Meta Ads agency, social media marketing, performance marketing, lead generation, content marketing, website development, branding agency, online marketing, digital growth agency, marketing consultant" />
-  <link rel="canonical" href="https://www.primeamerican2016.com/" />
+  <link rel="canonical" href="https://primeamericanllc.com/" />
   <meta name="robots" content="index, follow" />
 
   <!-- Open Graph -->
@@ -17,16 +17,19 @@
   <meta property="og:title" content="Prime American — Premium Digital Marketing Agency" />
   <meta property="og:description"
     content="We grow revenue through SEO, paid ads, and AI-search visibility. Book a free strategy call." />
-  <meta property="og:url" content="https://www.primeamerican2016.com/" />
+  <meta property="og:url" content="https://primeamericanllc.com/" />
   <meta property="og:site_name" content="Prime American" />
-  <meta property="og:image" content="https://www.primeamerican2016.com/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image" content="https://primeamericanllc.com/og-image.jpg" />
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Prime American — Premium Digital Marketing Agency" />
   <meta name="twitter:description"
     content="We grow revenue through SEO, paid ads, and AI-search visibility. Book a free strategy call." />
-  <meta name="twitter:image" content="https://www.primeamerican2016.com/og-image.jpg" />
+  <meta name="theme-color" content="#0F172A" />
+  <meta name="twitter:image" content="https://primeamericanllc.com/og-image.jpg" />
 
   <link rel="icon"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232563EB'/%3E%3Cstop offset='1' stop-color='%2314B8A6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='22' fill='url(%23g)'/%3E%3Cpath d='M25 68 L45 32 L58 55 L70 30 L82 68' stroke='white' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
@@ -36,8 +39,8 @@
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "Prime American",
-  "url": "https://www.primeamerican2016.com/",
-  "logo": "https://www.primeamerican2016.com/logo.png",
+  "url": "https://primeamericanllc.com/",
+  "logo": "https://primeamericanllc.com/logo.png",
   "description": "Premium digital marketing agency specializing in SEO, AEO, GEO, paid media, and web development for startups, ecommerce, and local businesses.",
   "sameAs": []
 }
@@ -45,17 +48,20 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
+  "@type": "ProfessionalService",
   "name": "Prime American",
-  "image": "https://www.primeamerican2016.com/logo.png",
+  "url": "https://primeamericanllc.com/",
+  "image": "https://primeamericanllc.com/logo.png",
   "priceRange": "$$",
   "telephone": "+1-917-338-7086",
-  "email": "info@Primeamerican2016.com",
+  "email": "info@primeamericanllc.com",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "206 Plainview",
-    "addressLocality": "New York",
-    "addressCountry": "USA"
+    "streetAddress": "405 RXR Plaza",
+    "addressLocality": "Uniondale",
+    "addressRegion": "NY",
+    "postalCode": "11556",
+    "addressCountry": "US"
   }
 }
 </script>
@@ -1449,17 +1455,100 @@
         height: 27px;
       }
     }
+
+    /* ===== Upgrade: trust bar, tools, assistant ===== */
+    header:not(.scrolled) .logo, header:not(.scrolled) nav a { color: #fff; }
+    header:not(.scrolled) .hamburger span { background: #fff; }
+    .trust-bar { background: var(--secondary); color: #CBD5E1; font-size: 13.5px; font-weight: 600; }
+    .trust-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 34px; padding: 14px 24px; }
+    .clients-strip { padding: 40px 0 10px; text-align: center; }
+    .clients-label { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #64748B; font-weight: 700; margin: 0 0 18px; }
+    .logo-row, .badge-row { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 28px 44px; }
+    .logo-row img { height: 32px; width: auto; filter: grayscale(1); opacity: .7; transition: .3s; }
+    .logo-row img:hover { filter: none; opacity: 1; }
+    .badge-row { margin-top: 22px; }
+    .badge-row img { height: 54px; width: auto; }
+    .service-icon svg { width: 24px; height: 24px; }
+    .svc-tag { display: block; margin-top: 4px; font-size: 12px; font-weight: 600; color: var(--accent); letter-spacing: 0; }
+    .contact-item { display: block; }
+    a.contact-item:hover { color: var(--primary); }
+
+    #tools { background: linear-gradient(180deg, #fff, var(--bg)); }
+    .tool-tabs { display: flex; justify-content: center; gap: 8px; margin: 0 auto 26px; background: #EEF2F7; padding: 6px; border-radius: 999px; width: max-content; max-width: 100%; flex-wrap: wrap; }
+    .tool-tab { border: 0; background: transparent; padding: 11px 20px; border-radius: 999px; font: 600 14.5px 'Inter', sans-serif; color: #475569; cursor: pointer; }
+    .tool-tab.active { background: #fff; color: var(--primary); box-shadow: 0 6px 18px -10px rgba(15, 23, 42, .35); }
+    .tool-panel { max-width: 860px; margin: 0 auto; background: #fff; border: 1px solid #EEF1F6; border-radius: 24px; padding: 38px; box-shadow: 0 30px 60px -40px rgba(15, 23, 42, .35); }
+    .quiz-progress { height: 6px; background: #EEF2F7; border-radius: 9px; overflow: hidden; }
+    .quiz-progress span { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--primary), var(--accent)); transition: width .35s ease; }
+    .quiz-count { font-size: 13px; color: #64748B; font-weight: 600; margin: 16px 0 6px; }
+    .quiz-q { font-size: 22px; line-height: 1.35; margin-bottom: 20px; }
+    .quiz-opts { display: grid; gap: 10px; }
+    .quiz-opt { text-align: left; border: 1.5px solid #E2E8F0; background: #fff; border-radius: 14px; padding: 15px 18px; font: 500 15px 'Inter', sans-serif; cursor: pointer; transition: .2s; color: var(--text); }
+    .quiz-opt:hover, .quiz-opt:focus-visible { border-color: var(--primary); background: #F5F8FF; outline: none; }
+    .quiz-result:not([hidden]) { display: grid; grid-template-columns: 150px 1fr; gap: 32px; align-items: start; }
+    .score-ring { position: relative; width: 150px; height: 150px; }
+    .score-ring svg { transform: rotate(-90deg); width: 100%; height: 100%; }
+    .ring-bg { fill: none; stroke: #EEF2F7; stroke-width: 12; }
+    .ring-fg { fill: none; stroke: url(#none); stroke: var(--primary); stroke-width: 12; stroke-linecap: round; stroke-dasharray: 327; stroke-dashoffset: 327; transition: stroke-dashoffset 1.2s ease; }
+    .score-ring strong { position: absolute; inset: 0; display: grid; place-items: center; font-size: 40px; font-weight: 800; }
+    .quiz-result h3 { font-size: 22px; margin-bottom: 8px; }
+    .quiz-result p { color: #475569; line-height: 1.6; margin: 0 0 12px; }
+    .fix-list { margin: 0 0 20px; padding-left: 20px; color: #334155; line-height: 1.7; font-size: 14.5px; }
+    .tool-ctas { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn-ghost-dark { background: transparent; border: 1.5px solid #CBD5E1; color: var(--text); cursor: pointer; font: inherit; font-weight: 600; }
+    .btn-ghost-dark:hover { border-color: var(--primary); color: var(--primary); }
+    .roi-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 34px; }
+    .roi-inputs label { display: block; font-size: 14px; font-weight: 600; color: #334155; margin-bottom: 22px; }
+    .roi-inputs output { float: right; color: var(--primary); font-weight: 700; }
+    .roi-inputs input[type=range] { width: 100%; margin-top: 10px; accent-color: var(--primary); }
+    .roi-out { background: var(--secondary); color: #E2E8F0; border-radius: 20px; padding: 28px; }
+    .roi-label { font-size: 13px; color: #94A3B8; margin: 0 0 6px; }
+    .roi-big { font-size: 34px; font-weight: 800; margin: 0 0 18px; background: linear-gradient(90deg, #60A5FA, #2DD4BF); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .roi-row { display: flex; justify-content: space-between; padding: 10px 0; border-top: 1px solid rgba(148, 163, 184, .2); font-size: 14.5px; }
+    .roi-note { font-size: 12px; color: #94A3B8; line-height: 1.55; margin: 14px 0 18px; }
+
+    .assist { position: fixed; right: 22px; bottom: 22px; z-index: 1000; display: flex; flex-direction: column; align-items: flex-end; gap: 10px; }
+    .assist-launch, .assist-wa { width: 58px; height: 58px; border-radius: 50%; border: 0; display: grid; place-items: center; cursor: pointer; box-shadow: 0 14px 30px -10px rgba(15, 23, 42, .5); transition: transform .2s; }
+    .assist-launch { background: linear-gradient(135deg, var(--primary), var(--accent)); order: 3; }
+    .assist-wa { background: #25D366; width: 46px; height: 46px; order: 2; }
+    .assist-launch:hover, .assist-wa:hover { transform: scale(1.07); }
+    .assist-panel { order: 1; width: min(370px, calc(100vw - 32px)); height: min(540px, calc(100vh - 160px)); background: #fff; border-radius: 22px; box-shadow: 0 30px 70px -20px rgba(15, 23, 42, .45); display: flex; flex-direction: column; overflow: hidden; border: 1px solid #E2E8F0; }
+    .assist-panel[hidden] { display: none; }
+    .assist-head { display: flex; align-items: center; gap: 12px; padding: 16px 18px; background: var(--secondary); color: #fff; }
+    .assist-head small { display: block; font-size: 11.5px; color: #94A3B8; margin-top: 2px; }
+    .assist-x { margin-left: auto; background: none; border: 0; color: #fff; font-size: 26px; cursor: pointer; line-height: 1; }
+    .assist-log { flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 10px; background: var(--bg); }
+    .msg { max-width: 86%; padding: 11px 14px; border-radius: 16px; font-size: 14px; line-height: 1.5; white-space: pre-line; }
+    .msg.bot { background: #fff; border: 1px solid #E2E8F0; border-bottom-left-radius: 4px; align-self: flex-start; }
+    .msg.me { background: var(--primary); color: #fff; border-bottom-right-radius: 4px; align-self: flex-end; }
+    .msg a { color: var(--primary); font-weight: 600; text-decoration: underline; }
+    .assist-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 12px 0; background: #fff; }
+    .chip { border: 1px solid #CBD5E1; background: #fff; border-radius: 999px; padding: 6px 12px; font: 500 12.5px 'Inter', sans-serif; cursor: pointer; color: #334155; }
+    .chip:hover { border-color: var(--primary); color: var(--primary); }
+    .assist-input { display: flex; gap: 8px; padding: 12px; background: #fff; }
+    .assist-input input { flex: 1; border: 1.5px solid #E2E8F0; border-radius: 12px; padding: 11px 12px; font: 14px 'Inter', sans-serif; }
+    .assist-input input:focus { outline: none; border-color: var(--primary); }
+    .assist-input button { border: 0; background: var(--primary); color: #fff; border-radius: 12px; width: 44px; cursor: pointer; font-size: 16px; }
+    .form-status { margin-top: 12px; font-size: 14px; color: #B91C1C; }
+
+    @media (max-width: 760px) {
+      .tool-panel { padding: 24px 18px; }
+      .roi-grid, .quiz-result:not([hidden]) { grid-template-columns: 1fr; }
+      .score-ring { margin: 0 auto; }
+      .quiz-q { font-size: 19px; }
+      .trust-row { gap: 6px 18px; font-size: 12.5px; }
+    }
   </style>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "item": { "@type": "BlogPosting", "headline": "Types of Digital Marketing Explained (2026)", "url": "https://www.primeamerican2016.com/#article-types-of-digital-marketing" } },
-    { "@type": "ListItem", "position": 2, "item": { "@type": "BlogPosting", "headline": "SEO for Beginners: The Complete Starter Guide", "url": "https://www.primeamerican2016.com/#article-seo-for-beginners" } },
-    { "@type": "ListItem", "position": 3, "item": { "@type": "BlogPosting", "headline": "Digital Marketing Trends to Watch in 2026", "url": "https://www.primeamerican2016.com/#article-digital-marketing-trends" } },
-    { "@type": "ListItem", "position": 4, "item": { "@type": "BlogPosting", "headline": "How to Do Local SEO: A Step-by-Step Guide", "url": "https://www.primeamerican2016.com/#article-local-seo" } },
-    { "@type": "ListItem", "position": 5, "item": { "@type": "BlogPosting", "headline": "AI Search Optimization: How to Rank on ChatGPT, Gemini & Perplexity", "url": "https://www.primeamerican2016.com/#article-ai-search-optimization" } }
+    { "@type": "ListItem", "position": 1, "item": { "@type": "BlogPosting", "headline": "Types of Digital Marketing Explained (2026)", "url": "https://primeamericanllc.com/#article-types-of-digital-marketing" } },
+    { "@type": "ListItem", "position": 2, "item": { "@type": "BlogPosting", "headline": "SEO for Beginners: The Complete Starter Guide", "url": "https://primeamericanllc.com/#article-seo-for-beginners" } },
+    { "@type": "ListItem", "position": 3, "item": { "@type": "BlogPosting", "headline": "Digital Marketing Trends to Watch in 2026", "url": "https://primeamericanllc.com/#article-digital-marketing-trends" } },
+    { "@type": "ListItem", "position": 4, "item": { "@type": "BlogPosting", "headline": "How to Do Local SEO: A Step-by-Step Guide", "url": "https://primeamericanllc.com/#article-local-seo" } },
+    { "@type": "ListItem", "position": 5, "item": { "@type": "BlogPosting", "headline": "AI Search Optimization: How to Rank on ChatGPT, Gemini & Perplexity", "url": "https://primeamericanllc.com/#article-ai-search-optimization" } }
   ]
 }
 </script>
@@ -1467,20 +1556,26 @@
 
 <body>
 
-  <!-- Floating WhatsApp widget -->
-  <div class="whatsapp-widget">
-    <div class="whatsapp-bubble" id="waBubble">
-      <button class="wa-bubble-close" id="waBubbleClose" aria-label="Close">&times;</button>
-      <strong>Prime American</strong>
-      Hi there! 👋 Chat with us directly on WhatsApp — usually replies within a few minutes.
+  <!-- Prime Assistant: answers common questions, hands off to WhatsApp / form -->
+  <div class="assist" id="assist">
+    <div class="assist-panel" id="assistPanel" role="dialog" aria-label="Prime American assistant" hidden>
+      <div class="assist-head">
+        <span class="logo-mark">P</span>
+        <div><strong>Prime Assistant</strong><small>Instant answers · a human replies within 1 business day</small></div>
+        <button class="assist-x" id="assistClose" aria-label="Close chat">&times;</button>
+      </div>
+      <div class="assist-log" id="assistLog" aria-live="polite"></div>
+      <div class="assist-chips" id="assistChips"></div>
+      <form class="assist-input" id="assistForm">
+        <input id="assistText" autocomplete="off" placeholder="Ask about services, pricing, SEO…" aria-label="Your question" />
+        <button type="submit" aria-label="Send">➤</button>
+      </form>
     </div>
-    <a class="whatsapp-float"
-      href="https://wa.me/918826776018?text=Hi%20Prime%20American%2C%20I%27d%20like%20to%20know%20more." target="_blank"
-      rel="noopener" aria-label="Chat on WhatsApp">
-      <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" fill="#fff">
-        <path
-          d="M16.02 3C9.4 3 4 8.4 4 15.02c0 2.23.6 4.32 1.65 6.12L4 29l8.06-1.6a12.9 12.9 0 0 0 3.96.62h.01C22.6 28.02 28 22.62 28 15.99 28 9.37 22.63 3 16.02 3zm7.1 18.06c-.3.85-1.72 1.63-2.38 1.72-.6.09-1.37.13-2.2-.14-.5-.16-1.15-.37-1.98-.72-3.48-1.5-5.75-5-5.93-5.24-.17-.24-1.42-1.89-1.42-3.6 0-1.72.9-2.56 1.22-2.9.32-.35.7-.43.94-.43h.68c.22 0 .5-.04.79.6.3.68.99 2.35 1.08 2.52.09.17.15.37.03.6-.12.24-.18.38-.36.58-.18.2-.38.45-.54.6-.18.18-.37.37-.16.72.21.36.94 1.55 2.02 2.51 1.39 1.24 2.56 1.62 2.92 1.8.36.18.57.15.78-.09.21-.24.9-1.05 1.14-1.41.24-.36.48-.3.79-.18.32.12 2.02.95 2.36 1.13.35.17.58.26.66.4.09.16.09.85-.2 1.7z" />
-      </svg>
+    <button class="assist-launch" id="assistLaunch" aria-label="Open chat" aria-expanded="false">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>
+    </button>
+    <a class="assist-wa" href="https://wa.me/19173387086?text=Hi%20Prime%20American%2C%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+      <svg viewBox="0 0 32 32" width="22" height="22" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.2.6 4.3 1.7 6.1L4 29l8.1-1.6c1.2.4 2.6.6 3.9.6 6.6 0 12-5.4 12-12S22.6 3 16 3zm6.9 17.1c-.3.8-1.7 1.6-2.4 1.7-.6.1-1.4.1-2.3-.1-.5-.2-1.2-.4-2.1-.8-3.7-1.6-6.1-5.3-6.3-5.6-.2-.2-1.5-2-1.5-3.8s1-2.7 1.3-3.1c.3-.4.7-.5 1-.5h.7c.2 0 .5-.1.8.6.3.7 1 2.5 1.1 2.7.1.2.1.4 0 .6-.1.2-.2.4-.4.6l-.6.7c-.2.2-.4.4-.2.8.2.4 1 1.7 2.2 2.7 1.5 1.3 2.8 1.8 3.2 2 .4.2.6.2.8-.1.2-.3 1-1.1 1.2-1.5.3-.4.5-.3.9-.2.4.1 2.3 1.1 2.7 1.3.4.2.7.3.8.5.1.1.1.9-.2 1.7z"/></svg>
     </a>
   </div>
 
@@ -1493,6 +1588,7 @@
         <ul>
           <li><a href="#about">About</a></li>
           <li><a href="#services">Services</a></li>
+          <li><a href="#tools">Free Tools</a></li>
           <li><a href="#pricing">Pricing</a></li>
           <li><a href="#case-studies">Case Studies</a></li>
           <li><a href="#process">Process</a></li>
@@ -1502,7 +1598,7 @@
         </ul>
       </nav>
       <div class="header-cta">
-        <a href="https://wa.me/918826776018?text=Hi%20Prime%20American%2C%20I%27d%20like%20to%20book%20a%20consultation."
+        <a href="https://wa.me/19173387086?text=Hi%20Prime%20American%2C%20I%27d%20like%20to%20book%20a%20consultation."
           target="_blank" rel="noopener" class="btn btn-primary" data-ripple>Book Consultation</a>
         <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
           <span></span><span></span><span></span>
@@ -1519,7 +1615,8 @@
     <ul>
       <li><a href="#about">About</a></li>
       <li><a href="#services">Services</a></li>
-      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#tools">Free Tools</a></li>
+          <li><a href="#pricing">Pricing</a></li>
       <li><a href="#case-studies">Case Studies</a></li>
       <li><a href="#process">Process</a></li>
       <li><a href="#faq">FAQ</a></li>
@@ -1537,7 +1634,7 @@
       <p class="lead">Prime American is a premium performance-marketing partner. We combine SEO, paid media, and
         AI-search optimization (AEO/GEO) to turn visibility into revenue.</p>
       <div class="hero-ctas">
-        <a href="https://wa.me/918826776018?text=Hi%20Prime%20American%2C%20I%27d%20like%20to%20book%20a%20consultation."
+        <a href="https://wa.me/19173387086?text=Hi%20Prime%20American%2C%20I%27d%20like%20to%20book%20a%20consultation."
           target="_blank" rel="noopener" class="btn btn-primary" data-ripple>Book a Free Consultation</a>
         <a href="#services" class="btn btn-ghost" data-ripple>Explore Services</a>
       </div>
@@ -1547,6 +1644,27 @@
         <div><strong>30</strong><span>AI-search featured citations</span></div>
         <div><strong>2.6yrs</strong><span>Avg. client tenure</span></div>
       </div>
+    </div>
+  </section>
+
+  <!-- Trust bar -->
+  <div class="trust-bar" aria-label="How we work">
+    <div class="container trust-row">
+      <span>✓ Month-to-month, no lock-in</span>
+      <span>✓ Senior strategist on every account</span>
+      <span>✓ Revenue-linked monthly reporting</span>
+      <span>✓ Reply within one business day</span>
+    </div>
+  </div>
+
+  <!-- CLIENT LOGOS / BADGES: remove the "hidden" attribute once real logos are added.
+       Add <img src="logos/client.svg" alt="Client name" height="32"> tags inside .logo-row,
+       and review/partner badges (Google Partner, Meta Partner, Clutch) inside .badge-row. -->
+  <section id="clients" class="clients-strip" hidden>
+    <div class="container">
+      <p class="clients-label">Trusted by growing brands</p>
+      <div class="logo-row"></div>
+      <div class="badge-row"></div>
     </div>
   </section>
 
@@ -1597,62 +1715,62 @@
       </div>
       <div class="services-grid">
         <div class="service-card reveal">
-          <div class="service-icon">SE</div>
+          <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/><path d="M8 13l2-2 2 2 3-4"/></svg></div>
           <h3>SEO Services</h3>
           <p>Technical, on-page, and authority-building SEO that compounds organic traffic quarter over quarter.</p>
         </div>
         <div class="service-card reveal">
-          <div class="service-icon">GA</div>
+          <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
           <h3>Google Ads</h3>
           <p>Search, Performance Max, and Shopping campaigns managed for efficient, profitable CPA.</p>
         </div>
         <div class="service-card reveal">
-          <div class="service-icon">MA</div>
+          <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l14-6v14L3 13z"/><path d="M7 13v5a2 2 0 0 0 4 0v-3.5"/></svg></div>
           <h3>Meta Ads</h3>
           <p>Full-funnel Facebook and Instagram campaigns built around creative testing and ROAS.</p>
         </div>
         <div class="service-card reveal">
-          <div class="service-icon">SM</div>
+          <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></div>
           <h3>Social Media Marketing</h3>
           <p>Organic content strategy and community management that builds brand demand.</p>
         </div>
         <div class="service-card reveal">
-          <div class="service-icon">CM</div>
+          <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></div>
           <h3>Content Marketing</h3>
           <p>Editorial strategy and production that earns links, shares, and search rankings.</p>
         </div>
         <div class="service-card reveal">
-          <div class="service-icon">LS</div>
+          <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
           <h3>Local SEO</h3>
           <p>Google Business Profile optimization and local citations to dominate the map pack.</p>
         </div>
         <div class="service-card reveal">
-          <div class="service-icon">AI</div>
-          <h3>AI SEO</h3>
+          <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></div>
+          <h3>AI SEO <small class="svc-tag">Foundation</small></h3>
           <p>Structured content and technical setup that makes your brand legible to AI crawlers.</p>
         </div>
         <div class="service-card reveal">
-          <div class="service-icon">AE</div>
-          <h3>AEO Optimization</h3>
+          <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.5v.2M12 16.5h.01"/></svg></div>
+          <h3>AEO <small class="svc-tag">Answers &amp; snippets</small></h3>
           <p>Answer Engine Optimization so your brand shows up in direct AI-generated answers.</p>
         </div>
         <div class="service-card reveal">
-          <div class="service-icon">GE</div>
-          <h3>GEO Optimization</h3>
+          <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
+          <h3>GEO <small class="svc-tag">ChatGPT · Gemini · Perplexity</small></h3>
           <p>Generative Engine Optimization to earn citations inside ChatGPT, Gemini, and Claude.</p>
         </div>
         <div class="service-card reveal">
-          <div class="service-icon">EM</div>
+          <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
           <h3>Email Marketing</h3>
           <p>Lifecycle flows and campaigns that turn subscribers into repeat revenue.</p>
         </div>
         <div class="service-card reveal">
-          <div class="service-icon">WD</div>
+          <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></div>
           <h3>Web Development</h3>
           <p>Fast, conversion-focused websites built on modern, SEO-friendly architecture.</p>
         </div>
         <div class="service-card reveal">
-          <div class="service-icon">BR</div>
+          <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3 6.5 7 .9-5.1 4.8 1.3 7L12 17.8 5.8 21.2l1.3-7L2 9.4l7-.9z"/></svg></div>
           <h3>Branding</h3>
           <p>Positioning, identity, and messaging systems that make marketing easier to run.</p>
         </div>
@@ -1688,6 +1806,65 @@
           <div class="process-num">04</div>
           <h4>Report &amp; Scale</h4>
           <p>Monthly strategy calls and transparent dashboards keep growth compounding.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Free growth tools -->
+  <section id="tools">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">Free Growth Tools</span>
+        <h2>Check where you stand, in under 2 minutes</h2>
+        <p>Two free tools, with no sign-up needed. See how visible you are in AI search, and what better rankings could be worth to you.</p>
+      </div>
+      <div class="tool-tabs reveal" role="tablist">
+        <button class="tool-tab active" role="tab" aria-selected="true" data-tab="quiz">AI Search Visibility Score</button>
+        <button class="tool-tab" role="tab" aria-selected="false" data-tab="roi">Growth Revenue Calculator</button>
+      </div>
+
+      <div class="tool-panel reveal" id="panel-quiz">
+        <div class="quiz-body" id="quizBody">
+          <div class="quiz-progress"><span id="quizBar"></span></div>
+          <p class="quiz-count" id="quizCount"></p>
+          <h3 class="quiz-q" id="quizQ"></h3>
+          <div class="quiz-opts" id="quizOpts"></div>
+        </div>
+        <div class="quiz-result" id="quizResult" hidden>
+          <div class="score-ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="ring-bg"/><circle cx="60" cy="60" r="52" class="ring-fg" id="scoreArc"/></svg><strong id="scoreNum">0</strong></div>
+          <div>
+            <h3 id="scoreTitle"></h3>
+            <p id="scoreText"></p>
+            <ul class="fix-list" id="fixList"></ul>
+            <div class="tool-ctas">
+              <a href="#contact" class="btn btn-primary" data-prefill="AI SEO / AEO / GEO" id="quizCta">Get my free AI-search audit</a>
+              <button class="btn btn-ghost-dark" id="quizRestart" type="button">Retake</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tool-panel" id="panel-roi" hidden>
+        <div class="roi-grid">
+          <div class="roi-inputs">
+            <label>Monthly website visitors <output id="o-traffic"></output>
+              <input type="range" id="r-traffic" min="500" max="100000" step="500" value="5000"></label>
+            <label>Visitor-to-lead conversion rate <output id="o-conv"></output>
+              <input type="range" id="r-conv" min="0.5" max="10" step="0.5" value="2"></label>
+            <label>Lead-to-customer close rate <output id="o-close"></output>
+              <input type="range" id="r-close" min="5" max="60" step="5" value="20"></label>
+            <label>Average customer value ($) <output id="o-value"></output>
+              <input type="range" id="r-value" min="100" max="20000" step="100" value="1500"></label>
+          </div>
+          <div class="roi-out">
+            <p class="roi-label">Extra revenue per year with a 30–80% lift in qualified traffic</p>
+            <p class="roi-big" id="roiRange">—</p>
+            <div class="roi-row"><span>Today</span><strong id="roiNow">—</strong></div>
+            <div class="roi-row"><span>Extra leads / month</span><strong id="roiLeads">—</strong></div>
+            <p class="roi-note">This is an illustrative estimate, not a guarantee. Real results depend on your market, competition and starting point. We'll build a real forecast in your free audit.</p>
+            <a href="#contact" class="btn btn-primary" data-prefill="SEO Services" style="width:100%">Get my custom forecast</a>
+          </div>
         </div>
       </div>
     </div>
@@ -2162,11 +2339,11 @@
           <p>Whether you need SEO, paid media, or a full growth partner, our strategists are ready to map your plan.</p>
           <div class="contact-item">✉️&nbsp; info@primeamericanllc.com</div>
           <div class="contact-item">✉️&nbsp; support@primeamericanllc.com</div>
-          <div class="contact-item">📞&nbsp; +1 7328761823</div>
-          <div class="contact-item">📍&nbsp; 405 RXR PLAZA UNIONDALE NY 11556, USA</div>
+          <a class="contact-item" href="tel:+19173387086">📞&nbsp; +1 (917) 338-7086</a>
+          <div class="contact-item">📍&nbsp; 405 RXR Plaza, Uniondale, NY 11556, USA</div>
           <iframe class="map-box" style="border:none; width:100%;" loading="lazy"
             referrerpolicy="no-referrer-when-downgrade"
-            src="https://www.google.com/maps?q=206+Plainview,+New+York,+USA&output=embed"
+            src="https://www.google.com/maps?q=405+RXR+Plaza,+Uniondale,+NY+11556&output=embed"
             title="Prime American location map"></iframe>
         </div>
         <div>
@@ -2186,7 +2363,7 @@
             <div class="form-row">
               <div class="field" data-field="phone">
                 <label for="phone">Phone</label>
-                <input type="tel" id="phone" name="phone" placeholder="+1 917 338 7086" />
+                <input type="tel" id="phone" name="phone" placeholder="+1 555 123 4567" />
                 <span class="error-msg">Please enter a valid phone number.</span>
               </div>
               <div class="field" data-field="company">
@@ -2223,6 +2400,10 @@
                 </select>
                 <span class="error-msg">Please select a budget.</span>
               </div>
+            </div>
+            <div class="field" data-field="website">
+              <label for="website">Website (optional)</label>
+              <input type="url" id="website" name="website" placeholder="https://yourbusiness.com" />
             </div>
             <div class="field" data-field="message">
               <label for="message">Message</label>
@@ -2289,29 +2470,19 @@
         <div>
           <h5>Legal</h5>
           <ul>
-            <li><a href="#">Privacy Policy</a></li>
-            <li><a href="#">Terms of Service</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
         <span>© 2026 Prime American. All rights reserved.</span>
-        <span>Built for growth.</span>
+        <span><a href="tel:+19173387086">+1 (917) 338-7086</a> · <a href="mailto:info@primeamericanllc.com">info@primeamericanllc.com</a></span>
       </div>
     </div>
   </footer>
 
   <script>
-    // Floating WhatsApp greeting bubble
-    const waBubble = document.getElementById('waBubble');
-    const waBubbleClose = document.getElementById('waBubbleClose');
-    let waDismissed = false;
-    setTimeout(() => { if (!waDismissed) waBubble.classList.add('show'); }, 2500);
-    waBubbleClose.addEventListener('click', () => {
-      waDismissed = true;
-      waBubble.classList.remove('show');
-    });
-
     // Header scroll state
     const header = document.getElementById('site-header');
     window.addEventListener('scroll', () => {
@@ -2405,40 +2576,17 @@
         }
       });
       if (valid) {
-        leadForm.style.display = 'none';
-        successBox.classList.add('show');
-
-        // Save the lead as a downloadable CSV row (browsers cannot silently
-        // write into an arbitrary folder like the HTML file's directory, so
-        // this triggers a normal file download named prime-american-leads.csv).
-        const csvHeader = 'Name,Email,Phone,Company,Service,Budget,Message,Submitted At\n';
-        const csvRow = [values.name, values.email, values.phone, values.company, values.service, values.budget, values.message, new Date().toISOString()]
-          .map(v => '"' + String(v).replace(/"/g, '""') + '"')
-          .join(',') + '\n';
-        const blob = new Blob([csvHeader, csvRow], { type: 'text/csv;charset=utf-8;' });
-        const csvUrl = URL.createObjectURL(blob);
-        const csvLink = document.createElement('a');
-        csvLink.href = csvUrl;
-        csvLink.download = 'prime-american-leads.csv';
-        document.body.appendChild(csvLink);
-        csvLink.click();
-        document.body.removeChild(csvLink);
-        URL.revokeObjectURL(csvUrl);
-
-        // Open a pre-filled email draft to countrycoveinc@gmail.com. A static
-        // page can't send email silently on its own; this opens the visitor's
-        // default mail app with the details ready, and they click send.
-        const mailSubject = 'New Website Lead: ' + values.name;
-        const mailBody =
-          'Name: ' + values.name + '\n' +
-          'Email: ' + values.email + '\n' +
-          'Phone: ' + values.phone + '\n' +
-          'Company: ' + values.company + '\n' +
-          'Service Required: ' + values.service + '\n' +
-          'Budget: ' + values.budget + '\n' +
-          'Message: ' + values.message;
-        const mailtoUrl = 'mailto:countrycoveinc@gmail.com?subject=' + encodeURIComponent(mailSubject) + '&body=' + encodeURIComponent(mailBody);
-        window.open(mailtoUrl, '_blank');
+        const btn = leadForm.querySelector('button[type=submit]');
+        btn.disabled = true; btn.textContent = 'Sending…';
+        submitLead(values).then(() => {
+          leadForm.style.display = 'none';
+          successBox.classList.add('show');
+        }).catch(() => {
+          btn.disabled = false; btn.textContent = 'Send Message';
+          let st = leadForm.querySelector('.form-status');
+          if (!st) { st = document.createElement('p'); st.className = 'form-status'; leadForm.appendChild(st); }
+          st.innerHTML = 'Sorry, that did not send. Please call <a href="tel:+19173387086">+1 (917) 338-7086</a> or WhatsApp us.';
+        });
       }
     });
 
@@ -2501,6 +2649,144 @@
         tick();
       }
     })();
+
+    /* ===================== Upgrade scripts ===================== */
+    // SITE CONFIG: paste a free Web3Forms access key (web3forms.com) so leads arrive by email
+    // without opening the visitor's mail app. Leave empty to fall back to a pre-filled email.
+    const SITE = {
+      web3formsKey: '',
+      leadEmail: 'countrycoveinc@gmail.com',
+      phone: '19173387086',
+      phoneShow: '+1 (917) 338-7086'
+    };
+    const waLink = (t) => 'https://wa.me/' + SITE.phone + '?text=' + encodeURIComponent(t);
+
+    // ---- Prefill the contact form's service from tool CTAs ----
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest('[data-prefill]');
+      if (!a) return;
+      const sel = document.getElementById('service');
+      if (sel) sel.value = a.dataset.prefill;
+      const msg = document.getElementById('message');
+      if (msg && a.dataset.note && !msg.value) msg.value = a.dataset.note;
+    });
+
+    // ---- Tool tabs ----
+    document.querySelectorAll('.tool-tab').forEach(tab => tab.addEventListener('click', () => {
+      document.querySelectorAll('.tool-tab').forEach(t => { t.classList.toggle('active', t === tab); t.setAttribute('aria-selected', t === tab); });
+      document.getElementById('panel-quiz').hidden = tab.dataset.tab !== 'quiz';
+      document.getElementById('panel-roi').hidden = tab.dataset.tab !== 'roi';
+      document.getElementById('panel-' + tab.dataset.tab).classList.add('in');
+    }));
+
+    // ---- AI Search Visibility Score ----
+    const QUIZ = [
+      { q: 'Is your Google Business Profile claimed, complete, and updated in the last 30 days?', fix: 'Claim and fully complete your Google Business Profile, then post to it weekly.' },
+      { q: 'Do you have a separate page for each service you sell, rather than one services page?', fix: 'Build one page per core service so search engines and AI assistants can match each offer.' },
+      { q: 'Does your site have FAQ sections that answer real customer questions in the first sentence?', fix: 'Add answer-first FAQs. They are the easiest content for AI answer engines to quote.' },
+      { q: 'Have you added schema markup (Organization, LocalBusiness, FAQ, Service)?', fix: 'Add JSON-LD schema so engines understand who you are, where you are, and what you sell.' },
+      { q: 'When you ask ChatGPT or Perplexity for the best company like yours in your city, are you mentioned?', fix: 'Earn mentions on directories, review sites and industry lists that AI models cite.' },
+      { q: 'Do you have 25+ Google reviews with an average of 4.5 stars or higher?', fix: 'Start a steady review-request routine after every completed job or sale.' },
+      { q: 'Does your site load in under 3 seconds on mobile?', fix: 'Fix mobile speed: compress images, defer scripts, and improve Core Web Vitals.' },
+      { q: 'Do you publish helpful articles or guides at least twice a month?', fix: 'Publish expert content regularly to build topical authority.' },
+      { q: 'Are your business name, address, and phone identical everywhere online?', fix: 'Make your name, address and phone consistent across every listing.' },
+      { q: 'Do you track which leads come from Google, ads, and AI assistants?', fix: 'Set up GA4 conversions and call tracking so you know which channel pays off.' }
+    ];
+    const OPTS = [['Yes, fully', 10], ['Partly', 5], ['No / not sure', 0]];
+    let qi = 0, score = 0, fixes = [];
+    const $ = (id) => document.getElementById(id);
+    function renderQ() {
+      const item = QUIZ[qi];
+      $('quizBar').style.width = (qi / QUIZ.length * 100) + '%';
+      $('quizCount').textContent = 'Question ' + (qi + 1) + ' of ' + QUIZ.length;
+      $('quizQ').textContent = item.q;
+      $('quizOpts').innerHTML = '';
+      OPTS.forEach(([label, pts]) => {
+        const b = document.createElement('button');
+        b.type = 'button'; b.className = 'quiz-opt'; b.textContent = label;
+        b.onclick = () => { score += pts; if (pts < 10) fixes.push([pts, item.fix]); qi++; qi < QUIZ.length ? renderQ() : showResult(); };
+        $('quizOpts').appendChild(b);
+      });
+    }
+    function showResult() {
+      $('quizBody').hidden = true; $('quizResult').hidden = false;
+      const tier = score >= 75 ? ['Strong foundation', 'You are ahead of most competitors. The gains now come from earning AI-search citations and more authority.']
+        : score >= 45 ? ['Visible, but leaking leads', 'You show up sometimes, but competitors are likely taking clicks and AI recommendations you could win.']
+        : ['Largely invisible to AI search', 'Customers searching on Google and asking AI assistants are probably finding competitors first. The good news: these are fixable.'];
+      $('scoreTitle').textContent = tier[0]; $('scoreText').textContent = tier[1];
+      $('fixList').innerHTML = '';
+      fixes.sort((a, b) => a[0] - b[0]).slice(0, 3).forEach(([, f]) => { const li = document.createElement('li'); li.textContent = f; $('fixList').appendChild(li); });
+      if (!fixes.length) $('fixList').innerHTML = '<li>Keep building authority: digital PR, original data, expert content.</li>';
+      $('quizCta').dataset.note = 'My AI Search Visibility Score was ' + score + '/100. I would like a free audit.';
+      let n = 0; const t = setInterval(() => { $('scoreNum').textContent = n; if (n++ >= score) clearInterval(t); }, 14);
+      requestAnimationFrame(() => $('scoreArc').style.strokeDashoffset = 327 - 327 * score / 100);
+    }
+    $('quizRestart').onclick = () => { qi = 0; score = 0; fixes = []; $('scoreArc').style.strokeDashoffset = 327; $('quizResult').hidden = true; $('quizBody').hidden = false; renderQ(); };
+    renderQ();
+
+    // ---- Growth Revenue Calculator ----
+    const money = (v) => '$' + Math.round(v).toLocaleString('en-US');
+    function calc() {
+      const tr = +$('r-traffic').value, cv = +$('r-conv').value / 100, cl = +$('r-close').value / 100, val = +$('r-value').value;
+      $('o-traffic').textContent = tr.toLocaleString('en-US'); $('o-conv').textContent = (cv * 100) + '%';
+      $('o-close').textContent = Math.round(cl * 100) + '%'; $('o-value').textContent = money(val);
+      const yearNow = tr * cv * cl * val * 12;
+      $('roiNow').textContent = money(yearNow) + ' / yr';
+      $('roiRange').textContent = money(yearNow * 0.3) + ' – ' + money(yearNow * 0.8);
+      $('roiLeads').textContent = '+' + Math.round(tr * cv * 0.3) + ' to +' + Math.round(tr * cv * 0.8);
+    }
+    ['r-traffic', 'r-conv', 'r-close', 'r-value'].forEach(id => $(id).addEventListener('input', calc));
+    calc();
+
+    // ---- Prime Assistant (rule-based; no data leaves the page) ----
+    const KB = [
+      { k: ['price', 'pricing', 'cost', 'how much', 'plan', 'package', 'budget'], a: 'Our plans:\n• Starter: $1,500/mo (SEO + local, 4 content pieces)\n• Growth: $3,800/mo (SEO + AEO/GEO + paid media), our most popular plan\n• Enterprise: custom\nEverything is month-to-month. <a href="#pricing">See full plans</a>' },
+      { k: ['seo', 'rank', 'google', 'organic'], a: 'SEO is our core service: technical fixes, on-page optimization, content and authority building. Most clients see real ranking movement in 60–90 days, and growth compounds over 6–12 months. <a href="#tools">Take the free AI Visibility Score</a> to see where you stand.' },
+      { k: ['aeo', 'geo', 'chatgpt', 'gemini', 'perplexity', 'ai search', 'claude', 'llm'], a: 'AEO (Answer Engine Optimization) gets your answers into featured snippets and voice results. GEO (Generative Engine Optimization) gets you cited by ChatGPT, Gemini and Perplexity. We use structured content, schema and mentions on the sources these models trust.' },
+      { k: ['ads', 'ppc', 'google ads', 'meta', 'facebook', 'instagram', 'paid'], a: 'We manage Google Ads (Search, Performance Max, Shopping) and Meta Ads (Facebook and Instagram), with weekly creative testing and reports tied to cost per lead and ROAS.' },
+      { k: ['local', 'map', 'near me', 'business profile', 'gbp'], a: 'Local SEO: we optimize your Google Business Profile, build citations, run review routines and create location pages to win the map pack.' },
+      { k: ['website', 'web design', 'web development', 'landing'], a: 'We build fast, conversion-focused websites and landing pages with SEO and schema built in from day one.' },
+      { k: ['long', 'time', 'results', 'when', 'how soon'], a: 'Paid ads can bring leads within the first 2 weeks. SEO usually shows meaningful movement in 60–90 days and compounds after that.' },
+      { k: ['contract', 'cancel', 'month to month', 'lock'], a: 'No lock-in. All plans are month-to-month, and quarterly and annual terms come with a discount.' },
+      { k: ['industry', 'industries', 'niche', 'ecommerce', 'saas', 'startup', 'law', 'clinic'], a: 'We work with startups, local businesses, ecommerce brands, SaaS companies, personal brands and corporate teams.' },
+      { k: ['where', 'location', 'address', 'office', 'located'], a: 'Our office is at 405 RXR Plaza, Uniondale, NY 11556, and we work with clients across the US.' },
+      { k: ['contact', 'call', 'phone', 'talk', 'human', 'book', 'consult', 'meeting'], a: 'Happy to connect you with a strategist:\n• Call <a href="tel:+' + SITE.phone + '">' + SITE.phoneShow + '</a>\n• <a href="' + waLink('Hi Prime American, I would like to book a consultation.') + '" target="_blank" rel="noopener">WhatsApp us</a>\n• Or <a href="#contact">send the form</a>. We reply within one business day.' },
+      { k: ['hi', 'hello', 'hey'], a: 'Hi! What are you looking to grow: search rankings, ads, or visibility in AI search?' }
+    ];
+    const CHIPS = ['Pricing', 'SEO results timeline', 'What is AEO / GEO?', 'Google & Meta Ads', 'Talk to a human'];
+    const log = $('assistLog'), panel = $('assistPanel'), launch = $('assistLaunch');
+    function say(html, who) { const d = document.createElement('div'); d.className = 'msg ' + who; d[who === 'me' ? 'textContent' : 'innerHTML'] = html; log.appendChild(d); log.scrollTop = log.scrollHeight; }
+    function answer(text) {
+      const t = ' ' + text.toLowerCase() + ' ';
+      let best = null, hits = 0;
+      KB.forEach(item => { const h = item.k.filter(k => t.includes(k.length < 4 ? ' ' + k + ' ' : k)).length; if (h > hits) { hits = h; best = item; } });
+      setTimeout(() => say(best ? best.a : 'Good question. A strategist can answer that properly. <a href="' + waLink('Hi Prime American: ' + text) + '" target="_blank" rel="noopener">Send it on WhatsApp</a> or <a href="#contact">use the form</a>, and we will reply within one business day.', 'bot'), 350);
+    }
+    CHIPS.forEach(c => { const b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.textContent = c; b.onclick = () => { say(c, 'me'); answer(c); }; $('assistChips').appendChild(b); });
+    function toggleAssist(open) {
+      panel.hidden = !open; launch.setAttribute('aria-expanded', open);
+      if (open && !log.children.length) say('Hi! I\'m the Prime American assistant. Ask me about our services, pricing or timelines, or check your free AI Search Visibility Score.', 'bot');
+      if (open) $('assistText').focus();
+    }
+    launch.onclick = () => toggleAssist(panel.hidden);
+    $('assistClose').onclick = () => toggleAssist(false);
+    log.addEventListener('click', (e) => { if (e.target.matches('a[href^="#"]')) toggleAssist(false); });
+    $('assistForm').onsubmit = (e) => { e.preventDefault(); const v = $('assistText').value.trim(); if (!v) return; say(v, 'me'); $('assistText').value = ''; answer(v); };
+
+    // ---- Lead delivery ----
+    async function submitLead(values) {
+      values.website = (document.getElementById('website') || {}).value || '';
+      if (SITE.web3formsKey) {
+        const r = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify(Object.assign({ access_key: SITE.web3formsKey, subject: 'New website lead: ' + values.name, from_name: 'Prime American website' }, values))
+        });
+        if (!r.ok) throw new Error('send failed');
+        return;
+      }
+      const body = Object.entries(values).map(([k, v]) => k[0].toUpperCase() + k.slice(1) + ': ' + v).join('\n');
+      window.location.href = 'mailto:' + SITE.leadEmail + '?subject=' + encodeURIComponent('New website lead: ' + values.name) + '&body=' + encodeURIComponent(body);
+    }
   </script>
 </body>
 
