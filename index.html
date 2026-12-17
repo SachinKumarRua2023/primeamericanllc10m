@@ -3009,8 +3009,12 @@
     //    Each submission is appended as a new row; File > Download > CSV any time.
     // Nothing is ever stored on the visitor's computer.
     const SITE = {
-      leadEmail: 'countrycoveinc@gmail.com',
-      sheetUrl: '',
+      // Supabase (SQL database): every lead is saved as a row in the "leads" table.
+      supabaseUrl: '',   // e.g. https://abcdxyz.supabase.co
+      supabaseKey: '',   // the public "anon" key (safe in the browser: it can only INSERT leads)
+      // FormSubmit was unreliable (timeouts), so leads now go to Google Sheets + Gmail alert via Apps Script.
+      leadEmail: '',
+      sheetUrl: 'https://script.google.com/macros/s/AKfycby4Pu901ykKgymbrhwXIor3YwoKqvWcJ0q11Sx6f4pmP9G9stMhEJHEtbbm9cpfsguhtg/exec',
       phone: '19173387086',
       phoneShow: '+1 (917) 338-7086'
     };
@@ -3137,6 +3141,18 @@
       lead.page = location.href;
       lead.submitted_at = new Date().toISOString();
       const jobs = [];
+      if (SITE.supabaseUrl && SITE.supabaseKey) {
+        const row = {};
+        ['source', 'name', 'email', 'phone', 'company', 'website', 'service', 'budget', 'timeline', 'message', 'page', 'submitted_at']
+          .forEach(k => { row[k] = String(lead[k] == null ? '' : lead[k]); });
+        jobs.push(fetch(SITE.supabaseUrl.replace(/\/$/, '') + '/rest/v1/leads', {
+          method: 'POST',
+          // Legacy anon keys are JWTs (start with "eyJ") and also go in Authorization; new publishable keys go in apikey only.
+          headers: Object.assign({ apikey: SITE.supabaseKey, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
+            SITE.supabaseKey.startsWith('eyJ') ? { Authorization: 'Bearer ' + SITE.supabaseKey } : {}),
+          body: JSON.stringify(row)
+        }).then(r => { if (!r.ok) throw new Error('database save failed: ' + r.status); }));
+      }
       if (SITE.leadEmail) {
         jobs.push(fetch('https://formsubmit.co/ajax/' + SITE.leadEmail, {
           method: 'POST',
@@ -3148,8 +3164,10 @@
         }).then(r => r.json()).then(d => { if (String(d.success) !== 'true') throw new Error(d.message || 'email failed'); }));
       }
       if (SITE.sheetUrl) {
-        // Apps Script web apps don't send CORS headers, so this is fire-and-forget.
-        jobs.push(fetch(SITE.sheetUrl, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(lead) }));
+        // The Apps Script web app appends a row to the "Prime American Leads" sheet and emails an alert.
+        // It answers {"ok":true} with CORS allowed, so we only report success once the row is really saved.
+        jobs.push(fetch(SITE.sheetUrl, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(lead) })
+          .then(r => r.json()).then(d => { if (!d || d.ok !== true) throw new Error((d && d.error) || 'sheet save failed'); }));
       }
       if (!jobs.length) throw new Error('No lead destination configured');
       const results = await Promise.allSettled(jobs);
